@@ -3,7 +3,7 @@ body {
   background: linear-gradient(135deg, #fde8f0, #f7f0fb, #e8f0fd);
 }
 #getCat {
-  width: 20%;
+  width: 40%;
   border: 1px solid black;
   border-radius: 5%;
 }

@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  background: linear-gradient(135deg, #fde8f0, #f7f0fb, #e8f0fd);
+}
+#getCat {
+  width: 20%;
+  border: 1px solid black;
+  border-radius: 5%;
+}
+.icon {
+  width: 50px;
+}
+.getBtns {
+  border-radius: 100%;
+  padding: 5px;
+  margin: 15px;
+}
+.btnsDiv {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat Dating App || Random</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Cat Dating App</h1>
+    <h3>Pussy Finder</h3>
+
+    <select
+      onchange="showBreedImage(value)"
+      name="breed_selector"
+      id="breed_selector"
+    >
+      <option>Choose a cat breed:</option>
+    </select>
+    <br />
+    <br />
+    <img id="getCat" src="" />
+
+    <div class="btnsDiv">
+      <button class="getBtns" onclick="goLeft()">
+        <img
+          class="icon"
+          src="assets/thumb-down.png"
+          title="I dislike this cat"
+        />
+      </button>
+      <button class="getBtns" onclick="loveThisCat()">
+        <img src="assets/heart.png" class="icon" title="I LOVE THIS CAT" />
+      </button>
+      <button class="getBtns" onclick="goRight()">
+        <img
+          class="icon"
+          src="assets/thumbs-up.png"
+          title="I like this cat"
+        /></button
+      ><br />
+    </div>
+    <button onclick="skipCurrentCat()">Skip</button>
+
+    <p id="desc"></p>
+    <details>
+      <summary>Liked cats</summary>
+      <p id="liCats">—</p>
+    </details>
+    <details>
+      <summary>Disliked cats</summary>
+      <p id="diCats">—</p>
+    </details>
+    <details>
+      <summary>Loved cats</summary>
+      <p id="loCats">—</p>
+    </details>
+
+    <p id="loCats"></p>
+    <button onclick="resetLocalStorage()">reset ALL data</button>
+    <script src="app.js"></script>
+  </body>
+</html>
